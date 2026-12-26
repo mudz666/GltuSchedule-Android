@@ -16,7 +16,7 @@ object AppInfo {
      * 这里还写着 0.11beta，界面上显示的就是旧版本号。
      * 现在统一走 [version]。
      */
-    private const val FALLBACK_VERSION = "0.14.0"
+    private const val FALLBACK_VERSION = "0.15.0"
 
     /**
      * 版本号 —— 运行时从 PackageManager 读，和

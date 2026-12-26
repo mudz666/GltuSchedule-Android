@@ -1,7 +1,7 @@
 # GltuSchedule · 安卓版
 
 > ## 🎓 专为 **桂林旅游学院（GLTU）** 同学做的课程表 Android 客户端
-> **版本 0.14.0** · 作者 **木下葵、mudz666**
+> **版本 0.15.0** · 作者 **木下葵、mudz666**
 
 > 📱 **鸿蒙版已发布** → **[GltuSchedule-HarmonyOS](https://github.com/LTYksa/GltuSchedule-HarmonyOS)**
 > （纯血鸿蒙 HarmonyOS NEXT 原生重写，ArkTS + ArkUI）
@@ -178,14 +178,13 @@ App 会把那天**当成被补的那一天**来显示课程 —— 连**周次**
 
 ### ⬇️ 直接下载
 
-**[GltuSchedule-0.14.0-debug.apk](https://github.com/LTYksa/GltuSchedule-Android/releases/download/v0.14.0/GltuSchedule-0.14.0-debug.apk)** · 17.35 MB
+从 [最新 Release](https://github.com/mudz666/GltuSchedule-Android/releases/latest) 下载 APK，可用同页的 `SHA256SUMS` 校验文件。Release 构建沿用本仓库 0.14.0 测试包的调试签名。
 
-```
-SHA-256: 937e17914b6fb32dd454e8bc281ba3ee81c6f67ae0eba54a2e158b63aeaa3bf4
-```
+### 自动发布
 
-> 也可以到 [Releases](../../releases) 页面查看所有版本。
-> 本次是 **debug 签名**包，仅供测试与同学间分享；首次安装需允许「安装未知来源应用」。
+在 `app-android/app/build.gradle.kts` 同时递增 `versionName`（如 `0.15.1`）和 `versionCode`，推送到 `main` 后自动运行单元测试、构建、签名并发布对应版本。普通代码提交不会发布。
+
+也可在 [Android Release](https://github.com/mudz666/GltuSchedule-Android/actions/workflows/android-release.yml) 选择 **Run workflow**，使用 `main` 分支手动运行。已有同名 Release 时保留原附件，本次构建可在运行页面的 Artifacts 中下载，保留 14 天。
 
 ### ⚙️ 安装后建议设置
 
